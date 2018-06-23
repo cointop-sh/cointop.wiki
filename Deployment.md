@@ -10,6 +10,8 @@ Homebrew
 
 Snapcraft
 
+- install snapcraft,
+- login to snapcraft
 - run `make snap/build-and-deploy`
 
 Copr
