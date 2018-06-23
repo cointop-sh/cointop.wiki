@@ -1,3 +1,5 @@
+(This page is intended for cointop authors)
+
 Flatpak
 
 - [github.com/flathub/com.github.miguelmota.Cointop](https://github.com/flathub/com.github.miguelmota.Cointop)
