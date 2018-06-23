@@ -19,3 +19,11 @@ Snapcraft
 Copr
 
 - get copr api key from [https://copr.fedorainfracloud.org/api/](https://copr.fedorainfracloud.org/api/) and save it to `~/.config/copr`
+- `make copr/install/cli`
+- `make rpm/install/deps`
+- `make rpm/dirs`
+- `make rpm/cp/specs`
+- `make rpm/download` # need to edit this
+- `make rpm/build`
+- `make copr/build`
+
