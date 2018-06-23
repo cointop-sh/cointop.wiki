@@ -18,4 +18,4 @@ Snapcraft
 
 Copr
 
-- TODO:
+- get copr api key from [https://copr.fedorainfracloud.org/api/](https://copr.fedorainfracloud.org/api/) and save it to `~/.config/copr`
