@@ -7,3 +7,11 @@ Homebrew
 
 - [github.com/Homebrew/homebrew-core/pulls](https://github.com/Homebrew/homebrew-core/pulls)
   - create a new pull request with updated url and sha256 
+
+Snapcraft
+
+- run `make snap/build-and-deploy`
+
+Copr
+
+- TODO:
