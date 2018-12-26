@@ -24,7 +24,7 @@ Copr
 - `make rpm/install/deps`
 - `make rpm/dirs`
 - `make rpm/cp/specs`
-- `make rpm/download` # need to edit this
+- `make rpm/download VERSION=1.0.0` # update version
 - `make rpm/build`
-- `make copr/build`
+- `make copr/build` # this will submit a build to copr.fedorainfracloud.org
 
