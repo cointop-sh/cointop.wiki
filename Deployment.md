@@ -4,6 +4,7 @@ Flatpak
 
 - [github.com/flathub/com.github.miguelmota.Cointop](https://github.com/flathub/com.github.miguelmota.Cointop)
   - update source url and sha256 to new revision archive
+  - alternatively: update tag 
 
 Homebrew
 
