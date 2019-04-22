@@ -32,5 +32,5 @@ Copr
 - get copr api key from [https://copr.fedorainfracloud.org/api/](https://copr.fedorainfracloud.org/api/) and save it to `~/.config/copr`
 - `make copr/install/cli`
 - `make rpm/install/deps`
-- `make copr/deploy VERSION=1.x.x`
+- `make copr/deploy`
 
