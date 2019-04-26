@@ -34,3 +34,7 @@ Copr
 - `make rpm/install/deps`
 - `make copr/deploy`
 
+AUR
+
+- go to [https://aur.archlinux.org/packages/cointop/](https://aur.archlinux.org/packages/cointop/)
+- update version and hash in PKGBUILD file
