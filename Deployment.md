@@ -36,5 +36,5 @@ Copr
 
 AUR
 
-- go to [https://aur.archlinux.org/packages/cointop/](https://aur.archlinux.org/packages/cointop/)
-- update version and hash in PKGBUILD file
+- go to [https://aur.archlinux.org/packages/cointop/](https://aur.archlinux.org/packages/cointop/) and git clone AUR repo (must be a maintainer to push)
+- update version and hash in PKGBUILD file and push
