@@ -17,6 +17,7 @@ Homebrew
 
 Flatpak
 
+- update version before creating release tag in `.flathub/com.github.miguelmota.Cointop.appdata.xml`
 - [github.com/flathub/com.github.miguelmota.Cointop](https://github.com/flathub/com.github.miguelmota.Cointop)
   - update source url and sha256 to new revision archive
   - alternatively: update tag 
@@ -30,6 +31,7 @@ Snapcraft
 Copr
 
 - get copr api key from [https://copr.fedorainfracloud.org/api/](https://copr.fedorainfracloud.org/api/) and save it to `~/.config/copr`
+- update version and commit hash in `.rpm/cointop.spec`
 - `make copr/install/cli`
 - `make rpm/install/deps`
 - `make copr/deploy`
