@@ -12,7 +12,7 @@ openssl dgst -sha256 1.x.x.tar.gz # for homebrew
 Homebrew
 
 - [github.com/Homebrew/homebrew-core/pulls](https://github.com/Homebrew/homebrew-core/pulls)
-  - create a new pull request with updated url and sha256 
+  - create a new pull request with updated url and sha256 in `Formula/cointop.rb`
   - `brew bump-formula-pr --url='https://github.com/miguelmota/cointop/archive/1.x.x.tar.gz' --sha256='abc...123' cointop`
 
 Flatpak
