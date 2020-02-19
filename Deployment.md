@@ -24,7 +24,7 @@ Flatpak
 
 Snapcraft
 
-- install [snapcraft](https://gist.github.com/miguelmota/6b76bb094526dd7d635b46a911116f84),
+- install [snapcraft](https://gist.github.com/miguelmota/6b76bb094526dd7d635b46a911116f84)
 - `snapcraft login`
 - run `make snap`
 
