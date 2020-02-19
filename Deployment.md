@@ -40,3 +40,4 @@ AUR
 
 - go to [https://aur.archlinux.org/packages/cointop/](https://aur.archlinux.org/packages/cointop/) and git clone AUR repo 
 - update version and hash in `PKGBUILD` and `.SRCINFO` files and push (must be a maintainer to write)
+- push to `ssh://aur@aur.archlinux.org/cointop.git`
