@@ -44,4 +44,4 @@ AUR
 
 FreeBSD
 
-- Unfortunately the maintainers of the FreshPort [package](https://www.freshports.org/finance/cointop/) still haven't given me access to update it.
+- Waiting onthe the maintainers of the FreshPort [package](https://www.freshports.org/finance/cointop/) to give me access to update it.
