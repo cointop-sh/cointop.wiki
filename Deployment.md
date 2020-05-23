@@ -32,9 +32,9 @@ Copr
 
 - get copr api key from [https://copr.fedorainfracloud.org/api/](https://copr.fedorainfracloud.org/api/) and save it to `~/.config/copr`
 - update version and commit hash in `.rpm/cointop.spec`
-- `make copr/install/cli`
-- `make rpm/install/deps`
-- `make copr/deploy`
+- `make copr-install-cli`
+- `make rpm-install-deps`
+- `make copr-deploy`
 
 AUR
 
