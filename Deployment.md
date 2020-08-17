@@ -44,4 +44,4 @@ AUR
 
 FreeBSD
 
-- Waiting on the the maintainers of the FreshPort [package](https://www.freshports.org/finance/cointop/) to give me access to update it.
+- Submit an SVN patch by filing a [bug report](https://bugs.freebsd.org/bugzilla/enter_bug.cgi)
