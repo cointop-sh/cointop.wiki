@@ -45,3 +45,4 @@ AUR
 FreeBSD
 
 - Submit an SVN patch by filing a [bug report](https://bugs.freebsd.org/bugzilla/enter_bug.cgi)
+- [patch example](https://gist.github.com/miguelmota/8fbe67032ddb5fa48420d5e24a1eb0ac)
