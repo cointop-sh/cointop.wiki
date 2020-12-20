@@ -42,6 +42,10 @@ AUR
 - update version and hash in `PKGBUILD` and `.SRCINFO` files and push (must be a maintainer to write)
 - push to `ssh://aur@aur.archlinux.org/cointop.git`
 
+Void Linux
+
+- Submit PR to [void-packges](https://github.com/void-linux/void-packages/blob/master/srcpkgs/cointop/template)
+
 FreeBSD
 
 - Submit an SVN patch by filing a [bug report](https://bugs.freebsd.org/bugzilla/enter_bug.cgi)
