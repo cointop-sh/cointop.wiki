@@ -45,6 +45,18 @@ AUR
 Void Linux
 
 - Submit PR to [void-packges](https://github.com/void-linux/void-packages/blob/master/srcpkgs/cointop/template)
+- Dev:
+```
+git clone git://github.com/void-linux/void-packages.git
+cd void-packages
+./xbps-src binary-bootstrap
+
+# build
+./xbps-src pkg cointop
+
+# install
+xbps-install --repository hostdir/binpkgs cointop
+```
 
 FreeBSD
 
