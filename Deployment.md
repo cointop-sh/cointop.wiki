@@ -58,6 +58,10 @@ cd void-packages
 xbps-install --repository hostdir/binpkgs cointop
 ```
 
+NixOS
+
+- Submit PR to [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/cointop/default.nix)
+
 FreeBSD
 
 - Submit an SVN patch by filing a [bug report](https://bugs.freebsd.org/bugzilla/enter_bug.cgi)
