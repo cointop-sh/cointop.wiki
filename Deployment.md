@@ -62,6 +62,14 @@ NixOS
 
 - Submit PR to [nixpkgs](https://github.com/NixOS/nixpkgs/blob/master/pkgs/applications/misc/cointop/default.nix)
 
+AppImage
+
+```
+make appimage
+```
+
+Then upload to releases page.
+
 FreeBSD
 
 - Submit an SVN patch by filing a [bug report](https://bugs.freebsd.org/bugzilla/enter_bug.cgi)
