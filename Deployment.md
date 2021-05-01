@@ -21,6 +21,7 @@ Flatpak
   - update release version and date in `com.github.miguelmota.Cointop.appdata.xml`
   - update source url and sha256 to new revision archive in `com.github.miguelmota.Cointop.json`
   - alternatively: update tag 
+  - press publish button https://flathub.org/builds/
 
 Snapcraft
 
