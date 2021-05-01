@@ -17,9 +17,9 @@ Homebrew
 
 Flatpak
 
-- update version before creating release tag in `.flathub/com.github.miguelmota.Cointop.appdata.xml`
 - [github.com/flathub/com.github.miguelmota.Cointop](https://github.com/flathub/com.github.miguelmota.Cointop)
-  - update source url and sha256 to new revision archive
+  - update release version and date in `com.github.miguelmota.Cointop.appdata.xml`
+  - update source url and sha256 to new revision archive in `com.github.miguelmota.Cointop.json`
   - alternatively: update tag 
 
 Snapcraft
