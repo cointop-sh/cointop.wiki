@@ -6,8 +6,14 @@ Release
 git tag 1.x.x
 make release
 
-openssl dgst -sha256 1.x.x.tar.gz # for homebrew
+# get sha256 digest
+openssl dgst -sha256 1.x.x.tar.gz
 ```
+
+Docker
+
+- [https://hub.docker.com/r/cointop/cointop](https://hub.docker.com/r/cointop/cointop)
+- publish latest and tagged release with `make docker-build-and-push` 
 
 Homebrew
 
